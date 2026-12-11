@@ -80,10 +80,3 @@ Explore public GitHub repositories with pagination, filters and cancellable API 
 
 <sub>Public GitHub API data. API limits apply.</sub>
 
----
-
-### About this portfolio
-
-These are learning projects prepared with AI assistance, not client work or employment history. They include sample storefront data and browser-local tools, not real sales or application services. Public technical notes and Arabic code walkthroughs support review and practice.
-
-Existing university coursework is kept separate. No invented clients, experience or contribution history.
